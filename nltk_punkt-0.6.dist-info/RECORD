@@ -1,0 +1,10 @@
+nltk_punkt-0.6.dist-info/INSTALLER,sha256=zuuue4knoyJ-UwPPXg8fezS7VCrXJQrAP7zeNuwvFQg,4
+nltk_punkt-0.6.dist-info/METADATA,sha256=ZNXCdNeuJ4mujCzsdDBsj516C3tZHKujPgTRcPMMrjY,199
+nltk_punkt-0.6.dist-info/RECORD,,
+nltk_punkt-0.6.dist-info/REQUESTED,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+nltk_punkt-0.6.dist-info/WHEEL,sha256=yQN5g4mg4AybRjkgi-9yy4iQEFibGQmlz78Pik5Or-A,92
+nltk_punkt-0.6.dist-info/top_level.txt,sha256=DEGJx0EeANhuUm93ukQfZw7mMoVh_CKMlg7Gm3M4_Y8,11
+nltk_punkt/__init__.py,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
+nltk_punkt/__pycache__/__init__.cpython-311.pyc,,
+nltk_punkt/__pycache__/main.cpython-311.pyc,,
+nltk_punkt/main.py,sha256=47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU,0
